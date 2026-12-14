@@ -132,6 +132,8 @@ toc:
 
 ### External examining
 
+- External examiner, [IKT115](https://www.uia.no/studier/emner/2025/host/ikt115.html), [IKT436](https://www.uia.no/english/studies/courses/2026/autumn/ikt436.html), [IKT112](https://www.uia.no/studier/emner/2025/var/ikt112.html), [IKT111](https://www.uia.no/english/studies/courses/2026/autumn/ikt111.html),  University of Agder, 2026.
+- External examiner, [IKT902](https://www.uia.no/studier/emner/2025/var/ikt902.html), [ELE213](https://www.uia.no/studier/emner/2025/var/ele213.html), University of Agder, 2025.
 - External examiner, master's theses, University of Agder, 2023–present.
 - External examiner, bachelor's theses, University of Agder, 2023–present.
 
