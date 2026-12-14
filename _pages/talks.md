@@ -60,8 +60,10 @@ toc:
 
 ## Conference presentations
 
-**2026**
+**2027** 
+- *The name before the code: Encephalitis lethargic and postencephalitic Parkinsonism in the Norwegian Health Archives Registry* Nordic Medical History Congress, Gothenburg, Sweden. April 2027.
 
+**2026**
 - *Technically plausible but clinically misleading? Expert evaluation of patient-personalized synthetic prostate MRI* The 15th Scandinavian conference on AI (SCAI), Odense, Denmark. June 2026.
 - *Neuropsychiatric deviations from normative profiles: An MRI-derived marker for early Alzheimer disease detection* International Symposium on Biomedical Image Analysis (IEEE ISBI), London, United Kingdom. April 2026.
 
